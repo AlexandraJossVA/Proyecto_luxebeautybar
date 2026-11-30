@@ -74,3 +74,8 @@ aside .brand,aside .who{width:100%;padding:2px 8px}aside .who{padding-bottom:6px
 aside button{padding:7px 10px;font-size:13px}aside .out{margin:0 0 0 auto}
 main{padding:20px 14px 40px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Mejora de transición visual en botones e inputs */
+button, input {
+  transition: all 0.2s ease-in-out;
+}
