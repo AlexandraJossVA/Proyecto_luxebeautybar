@@ -22,3 +22,5 @@ ESPECIALISTAS
 
 https://www.figma.com/design/EPqAenN5Xb07VBWrb7Wszu/Untitled?t=MjzU2IrGtfoW7GQw-1     
 
+# Prototipo de Interfaz (Figma) ESPECIALISTAS
+**Diseño actualizado:** (https://www.figma.com/design/1FWdQD25B02BGGJe5mdw1l/Untitled?node-id=0-1&t=hJcuRQom5DrLMlLU-1)
